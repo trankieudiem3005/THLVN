@@ -1,1 +1,1 @@
-Code giao diện SQAS của Tran Kieu Diem.
+Web Thư Viện Qnu
